@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  background-color: white;
+  font-family: "Comic Sans MS", cursive;
+}
+
+.fyc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.b1 {
+  width: 610px;
+  padding: 30px;
+  border: 2px solid #add8e6;
+  border-radius: 10px;
+  box-sizing: border-box;
+  background-color: white;
+}
+
+h3 {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.bg1 {
+  display: flex;
+  background-color: #4a6cf7;
+  color: white;
+  font-size: 27px;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.bg1 span:nth-child(1) {
+  width: 100px;
+}
+
+.bg1 span:nth-child(2) {
+  width: 220px;
+}
+
+.bg1 span:nth-child(3) {
+  width: 200px;
+}
+
+.product-row {
+  display: flex;
+  font-size: 27px;
+  font-style: italic;
+}
+
+.product-row span:nth-child(1) {
+  width: 100px;
+}
+
+.product-row span:nth-child(2) {
+  width: 220px;
+}
+
+.product-row span:nth-child(3) {
+  width: 200px;
+}
+
+.no-products {
+  font-size: 20px;
+}
